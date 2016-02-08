@@ -13,5 +13,5 @@ Included in folder:
 - Initial Project Information
 - General Payload Info
 - Matrix Vision Bluefox technical details (2), note: make sure you are looking at the right make
-    - the link to the product has more detail including more hardware and software: 
+    - the link to the product has more detail including hardware and software: 
 https://www.matrix-vision.com/camera-mvbluefox-nl.html?camera=mvBlueFOX-200wC&selectInterface=Alle&selectMpixels=Alle&selectFps=Alle&selectSensor=Alle&selectColor=Alle&selectSize=Alle&selectShutter=Alle&selectModel=Alle&col=1&row=1
